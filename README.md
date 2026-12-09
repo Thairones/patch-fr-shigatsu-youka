@@ -89,4 +89,4 @@ Ce patch s'appuie sur le [patch anglais](https://github.com/Nostramadeus/shigats
 
 D'après le README du patch anglais, New++ accepte les traductions de fans tant qu'elles sont clairement présentées comme non officielles, et interdit de publier des données extraites directement du jeu (programme, images, sons, textes). Toutes les notes de ce patch disent qu'il n'est pas officiel. Comme le patch anglais, il contient des scripts et des images dérivés de ceux du jeu, sinon les menus et les documents resteraient en japonais. Le jeu, son exe, ses sons et ses images non modifiées ne sont pas inclus.
 
-C'est une œuvre de fan, faite sans la moindre participation de New++. Les erreurs sont les nôtres, pas les leurs.
+C'est une œuvre de fan, faite sans la moindre participation de New++.
