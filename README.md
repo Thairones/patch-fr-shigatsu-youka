@@ -4,7 +4,7 @@ Voici une traduction française non officielle (非公式・二次創作) de *Sh
 
 Cette version 0.1 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées et les crédits.
 
-> Un conseil : ne cherche pas le jeu sur internet avant d'y jouer. les wikis explique la structure du VN dès le premier paragraphe.
+> Un conseil : ne cherche pas le jeu sur internet avant d'y jouer. les wikis expliquent la structure du VN dès le premier paragraphe.
 
 ## Installation
 
