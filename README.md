@@ -1,6 +1,6 @@
 # Shigatsu Youka (死月妖花～四月八日～), patch français
 
-Voici une traduction française non officielle (非公式・二次創作) de *Shigatsu Youka*, le visual novel gratuit de New++ (freem, jeu 19917, v2.0.0.4). New++ n'a rien à voir là-dedans : mieux vaut ne pas les déranger avec ce patch.
+Voici une traduction française non officielle (非公式・二次創作) de *Shigatsu Youka*, le visual novel gratuit de New++ (freem, jeu 19917, v2.0.0.4).
 
 Cette version 0.1 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées et les crédits. Tu n'as pas besoin du patch anglais : il te faut le jeu japonais et ce patch, rien d'autre.
 
