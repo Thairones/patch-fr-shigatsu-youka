@@ -2,17 +2,19 @@
 
 Voici une traduction française non officielle (非公式・二次創作) de *Shigatsu Youka*, le visual novel gratuit de New++ (freem, jeu 19917, v2.0.0.4).
 
-Cette version 0.1 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées et les crédits.
+Cette version 0.2 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées et les crédits.
 
 > Un conseil : ne cherche pas le jeu sur internet avant d'y jouer. les wikis expliquent la structure du VN dès le premier paragraphe.
 
 ## Installation
 
 1. Télécharge le jeu japonais gratuit (v2.0.0.4) chez l'auteur : https://www.freem.ne.jp/win/game/19917 . Décompresse-le où tu veux.
-2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.1.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
+2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.2.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
 3. Lance le jeu avec `Play with Locale Emulator.cmd` ou `Play (fullscreen).cmd`. Évite de double-cliquer sur l'exe : sans le lanceur, les accents s'affichent en caractères japonais (l'explication est plus bas).
 
-Le patch ne touche à aucun fichier du jeu : le moteur va chercher les fichiers du patch avant ceux de l'archive. À la fin, ton dossier doit ressembler à ça :
+4. Facultatif : le journal du jeu (molette de la souris vers le haut) place chaque lettre dans une case fixe, comme dans le jeu d'origine. Pour un espacement normal, ferme le jeu et double-clique sur `Journal - appliquer le correctif (facultatif).cmd`. Ça change un seul octet de l'exe, et `Journal - annuler le correctif.cmd` le remet comme avant. Sans cette étape, le journal reste lisible, avec les bons accents, mais espacé.
+
+Sans l'étape 4, le patch ne touche à aucun fichier du jeu : le moteur va chercher les fichiers du patch avant ceux de l'archive. À la fin, ton dossier doit ressembler à ça :
 
 ```
 Dossier du jeu/
@@ -21,6 +23,7 @@ Dossier du jeu/
 ├── Play (fullscreen).cmd           ├ pour lancer le jeu
 ├── LoadFont.ps1                    │
 ├── ShigatsuFR.ttf                  ┘ la police qui dessine les accents
+├── Journal - …correctif….cmd       (étape 4, facultative, avec corriger_journal.ps1)
 ├── LISEZ-MOI*.txt                  (les notes du patch)
 ├── 0000xxxx.lsb …                  (les scripts de l'histoire)
 ├── グラフィック/                    (images et animations)
