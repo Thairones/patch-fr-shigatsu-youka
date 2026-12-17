@@ -69,17 +69,13 @@ Elle doit être chargée au démarrage du jeu, et c'est le travail de `LoadFont.
 
 Quelques morceaux ne sont pas traduits, et c'est voulu :
 
-- des illustrations d'origine : les logos du titre, une signature manuscrite, les aperçus recadrés de la section Références, les textes sur fond rouge clignotant et les étiquettes de noms ;
-- des vignettes dont le texte est minuscule ou illisible, et quelques montages dont le texte est noyé dans un décor chargé ;
-- quelques passages du récit, des fiches, des discussions et des commentaires, laissés en anglais ;
-- six fichiers que je n'ai pas repris : le script `00001A65`, quatre images de la section Références et une carte de fin. Ces endroits s'affichent en japonais ;
+- quelques passages du récit, des fiches, des discussions et des commentaires, laissés en anglais (par soucis d'ia ne voulant pas les traduire) ;
 - les deux mots de la barre de la fenêtre (`終了` et `画面切替`) : ils sont dans l'exe, donc ils restent en japonais avec un exe d'origine.
 
-Ça ne veut pas dire que toutes les autres images d'origine sont sans texte.
 
 ## Ce qui n'est pas parfait
 
-Cette version n'a pas été jouée en entier : seule une partie a été vue en jeu. Le français peut sonner un peu étranger par endroits, parce que l'ordre des idées et le ton du japonais passent avant un français parfaitement naturel. Si une phrase te paraît fausse, ouvre une Issue avec une capture d'écran.
+Cette version n'a pas été jouée en entier (seulement 33% actuellement et toujours en betatesting) : seule une partie a été vue en jeu. Le français peut sonner un peu étranger par endroits, parce que l'ordre des idées et le ton du japonais passent avant un français parfaitement naturel. Si une phrase te paraît fausse, ouvre une Issue avec une capture d'écran.
 
 Les choix de traduction : prénom en premier, suffixes honorifiques gardés (-san, -kun, -chan...), tutoiement entre les filles, et notes de traduction en fin de ligne sous la forme `[NT : ...]`.
 
