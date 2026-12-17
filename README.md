@@ -10,7 +10,7 @@ Cette version 0.4 traduit l'histoire, les menus, les images de l'interface, les 
 
 1. Télécharge le jeu japonais gratuit (v2.0.0.4) chez l'auteur : https://www.freem.ne.jp/win/game/19917 . Décompresse-le où tu veux.
 2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.4.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
-3. Lance le jeu avec `Play with Locale Emulator.cmd` ou `Play (fullscreen).cmd`. Évite de double-cliquer sur l'exe : sans le lanceur, les accents s'affichent en caractères japonais (l'explication est plus bas).
+3. Lance le jeu avec `Play with Locale Emulator.cmd` (du DOSSIER, pas celui que tu as déjà sur ton pc) ou `Play (fullscreen).cmd`. Évite de double-cliquer sur l'exe : sans le lanceur, les accents s'affichent en caractères japonais (l'explication est plus bas).
 
 4. Facultatif : le journal du jeu (molette de la souris vers le haut) place chaque lettre dans une case fixe, comme dans le jeu d'origine. Pour un espacement normal, ferme le jeu et double-clique sur `Journal - appliquer le correctif (facultatif).cmd`. Ça change un seul octet de l'exe, et `Journal - annuler le correctif.cmd` le remet comme avant. Sans cette étape, le journal reste lisible, avec les bons accents, mais espacé.
 5. Facultatif aussi : la question de confirmation quand on quitte le jeu est en japonais. Ferme le jeu et double-clique sur `Quitter - traduire la boite (facultatif).cmd` (`Quitter - annuler la traduction.cmd` la remet comme avant).
