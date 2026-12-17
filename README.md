@@ -41,7 +41,7 @@ Dossier du jeu/
 
 **Des katakana à la place des accents ?** Le jeu a démarré sans la police. Ferme-le et relance-le avec un `.cmd`. Une sauvegarde faite avec une autre version (la version anglaise, par exemple) peut aussi en montrer, tant que tu n'as pas rejoué la scène et refait une sauvegarde.
 
-**Du japonais ou de l'anglais quelque part ?** Prends une capture d'écran (Win+Maj+S) et ouvre une [Issue](../../issues) en disant de quelle scène ou de quel écran il s'agit. (Hormis celle parlant de choses +18, mon ia ne me permets pas de le traduire, si quelqu'un connait une solution vous pouvez me contactez)
+**Du japonais ou de l'anglais quelque part ?** Prends une capture d'écran (Win+Maj+S) et ouvre une [Issue](../../issues) en disant de quelle scène ou de quel écran il s'agit. (Hormis celle parlant de choses +18, mon IA ne me permet pas de le traduire, si quelqu'un connaît une solution vous pouvez me contacter
 
 **Une fiche de la section Personnages qui devient illisible en plein milieu ?** Le jeu japonais d'origine le fait aussi, pour six fiches. Dans ce patch, leur texte français est écrit en entier dans les tables du jeu, mais elles n'ont pas été vérifiées une par une en jeu.
 
