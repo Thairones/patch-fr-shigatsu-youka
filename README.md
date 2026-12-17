@@ -2,14 +2,14 @@
 
 Voici une traduction française non officielle (非公式・二次創作) de *Shigatsu Youka*, le visual novel gratuit de New++ (freem, jeu 19917, v2.0.0.4).
 
-Cette version 0.3 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées et les crédits.
+Cette version 0.4 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées et les crédits.
 
 > Un conseil : ne cherche pas le jeu sur internet avant d'y jouer. les wikis expliquent la structure du VN dès le premier paragraphe.
 
 ## Installation
 
 1. Télécharge le jeu japonais gratuit (v2.0.0.4) chez l'auteur : https://www.freem.ne.jp/win/game/19917 . Décompresse-le où tu veux.
-2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.3.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
+2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.4.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
 3. Lance le jeu avec `Play with Locale Emulator.cmd` ou `Play (fullscreen).cmd`. Évite de double-cliquer sur l'exe : sans le lanceur, les accents s'affichent en caractères japonais (l'explication est plus bas).
 
 4. Facultatif : le journal du jeu (molette de la souris vers le haut) place chaque lettre dans une case fixe, comme dans le jeu d'origine. Pour un espacement normal, ferme le jeu et double-clique sur `Journal - appliquer le correctif (facultatif).cmd`. Ça change un seul octet de l'exe, et `Journal - annuler le correctif.cmd` le remet comme avant. Sans cette étape, le journal reste lisible, avec les bons accents, mais espacé.
@@ -72,7 +72,7 @@ Quelques morceaux ne sont pas traduits, et c'est voulu :
 - des illustrations d'origine : les logos du titre, une signature manuscrite, les aperçus recadrés de la section Références, les textes sur fond rouge clignotant et les étiquettes de noms ;
 - des vignettes dont le texte est minuscule ou illisible, et quelques montages dont le texte est noyé dans un décor chargé ;
 - quelques passages du récit, des fiches, des discussions et des commentaires, laissés en anglais ;
-- cinq fichiers du patch anglais, que je n'ai pas repris : le script `00001A65` et quatre images de la section Références. Ces endroits s'affichent en japonais ;
+- six fichiers que je n'ai pas repris : le script `00001A65`, quatre images de la section Références et une carte de fin. Ces endroits s'affichent en japonais ;
 - les deux mots de la barre de la fenêtre (`終了` et `画面切替`) : ils sont dans l'exe, donc ils restent en japonais avec un exe d'origine.
 
 Ça ne veut pas dire que toutes les autres images d'origine sont sans texte.
