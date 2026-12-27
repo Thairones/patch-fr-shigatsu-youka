@@ -2,14 +2,14 @@
 
 Voici une traduction française non officielle (非公式・二次創作) de *Shigatsu Youka*, le visual novel gratuit de New++ (freem, jeu 19917, v2.0.0.4).
 
-Cette version 0.4 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées et les crédits.
+Cette version 0.5 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées, les vidéos de titre, la chanson de fin et les crédits.
 
 > Un conseil : ne cherche pas le jeu sur internet avant d'y jouer. les wikis expliquent la structure du VN dès le premier paragraphe.
 
 ## Installation
 
 1. Télécharge le jeu japonais gratuit (v2.0.0.4) chez l'auteur : https://www.freem.ne.jp/win/game/19917 . Décompresse-le où tu veux.
-2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.4.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
+2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.5.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
 3. Lance le jeu avec `Play with Locale Emulator.cmd` (du DOSSIER, pas celui que tu as déjà sur ton pc) ou `Play (fullscreen).cmd`. Évite de double-cliquer sur l'exe : sans le lanceur, les accents s'affichent en caractères japonais (l'explication est plus bas).
 
 4. Facultatif : le journal du jeu (molette de la souris vers le haut) place chaque lettre dans une case fixe, comme dans le jeu d'origine. Pour un espacement normal, ferme le jeu et double-clique sur `Journal - appliquer le correctif (facultatif).cmd`. Ça change un seul octet de l'exe, et `Journal - annuler le correctif.cmd` le remet comme avant. Sans cette étape, le journal reste lisible, avec les bons accents, mais espacé.
@@ -32,7 +32,8 @@ Dossier du jeu/
 ├── グラフィック/                    (images et animations)
 ├── データベース/                    (tables : menus, références, encyclopédie, crédits)
 ├── ノベルシステム/                  (scripts du système)
-└── MOVIE/                          (vidéos du titre)
+├── MOVIE/                          (vidéos du titre)
+└── サウンド/                        (un son doublé)
 ```
 
 ## Si ça ne marche pas
@@ -57,7 +58,7 @@ Dossier du jeu/
 
 **Mise à jour.** Décompresse la nouvelle version par-dessus l'ancienne. Si `ShigatsuFR.ttf` a changé, ferme le jeu avant de le relancer : Windows ne remplace pas une police déjà chargée.
 
-**Désinstallation.** Si tu as lancé un correctif facultatif, lance d'abord son `.cmd` « annuler » (journal, boîte Quitter). Puis supprime les fichiers copiés : les `.lsb`, `データベース`, `グラフィック`, `ノベルシステム`, `MOVIE`, `Magpie`, `ShigatsuFR.ttf`, les `.ps1`, les `.cmd` et les `LISEZ-MOI*.txt`.
+**Désinstallation.** Si tu as lancé un correctif facultatif, lance d'abord son `.cmd` « annuler » (journal, boîte Quitter). Puis supprime les fichiers copiés : les `.lsb`, `データベース`, `グラフィック`, `ノベルシステム`, `MOVIE`, `サウンド`, `Magpie`, `ShigatsuFR.ttf`, les `.ps1`, les `.cmd` et les `LISEZ-MOI*.txt`.
 
 ## Pourquoi un lanceur
 
@@ -89,6 +90,6 @@ Le jeu appartient à New++ (X : @4gatsu_8ka). Il n'est pas distribué ici et ne 
 
 Ce patch s'appuie sur le [patch anglais](https://github.com/Nostramadeus/shigatsu-youka-english-translation), et le zip reprend environ quatre-vingts de ses fichiers tels quels (images et petits scripts).
 
-D'après le README du patch anglais, New++ accepte les traductions de fans tant qu'elles sont clairement présentées comme non officielles, et interdit de publier des données extraites directement du jeu (programme, images, sons, textes). Toutes les notes de ce patch disent qu'il n'est pas officiel. Comme le patch anglais, il contient des scripts et des images dérivés de ceux du jeu, sinon les menus et les documents resteraient en japonais. Le jeu, son exe, ses sons et ses images non modifiées ne sont pas inclus.
+D'après le README du patch anglais, New++ accepte les traductions de fans tant qu'elles sont clairement présentées comme non officielles, et interdit de publier des données extraites directement du jeu (programme, images, sons, textes). Toutes les notes de ce patch disent qu'il n'est pas officiel. Comme le patch anglais, il contient des scripts et des images dérivés de ceux du jeu (et, depuis la version 0.5, des vidéos et un son modifiés), sinon les menus et les documents resteraient en japonais. Le jeu, son exe et ses sons et images non modifiés ne sont pas inclus.
 
 C'est une œuvre de fan, faite sans la moindre participation de New++.
