@@ -2,14 +2,14 @@
 
 Voici une traduction française non officielle (非公式・二次創作) de *Shigatsu Youka*, le visual novel gratuit de New++ (freem, jeu 19917, v2.0.0.4).
 
-Cette version 0.5 traduit l'histoire, les menus, les images de l'interface, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées, les vidéos de titre, la chanson de fin et les crédits.
+Cette version 0.6 traduit l'histoire, les menus, les images de l'interface et du tutoriel, les documents de référence, l'encyclopédie, les fiches de personnages, les discussions avec Mika, les commentaires en direct, les cartes de texte animées, les vidéos de titre, la chanson de fin et les crédits.
 
 > Un conseil : ne cherche pas le jeu sur internet avant d'y jouer. les wikis expliquent la structure du VN dès le premier paragraphe.
 
 ## Installation
 
 1. Télécharge le jeu japonais gratuit (v2.0.0.4) chez l'auteur : https://www.freem.ne.jp/win/game/19917 . Décompresse-le où tu veux.
-2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.5.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
+2. Va sur la page [Releases](../../releases/latest) de ce dépôt, télécharge `patch-fr-shigatsu-youka-v0.6.zip`, puis décompresse-le dans le dossier du jeu, juste à côté de `死月妖花～四月八日～.exe`. Garde les sous-dossiers, et réponds oui si Windows te demande d'écraser des fichiers.
 3. Lance le jeu avec `Play with Locale Emulator.cmd` (du DOSSIER, pas celui que tu as déjà sur ton pc) ou `Play (fullscreen).cmd`. Évite de double-cliquer sur l'exe : sans le lanceur, les accents s'affichent en caractères japonais (l'explication est plus bas).
 
 4. Facultatif : le journal du jeu (molette de la souris vers le haut) place chaque lettre dans une case fixe, comme dans le jeu d'origine. Pour un espacement normal, ferme le jeu et double-clique sur `Journal - appliquer le correctif (facultatif).cmd`. Ça change un seul octet de l'exe, et `Journal - annuler le correctif.cmd` le remet comme avant. Sans cette étape, le journal reste lisible, avec les bons accents, mais espacé.
@@ -24,6 +24,7 @@ Dossier du jeu/
 ├── Play (fullscreen).cmd           ├ pour lancer le jeu
 ├── LoadFont.ps1                    │
 ├── ShigatsuFR.ttf                  ┘ la police qui dessine les accents
+├── ShigatsuFRMono.ttf              la même à chasse fixe, pour les paroles de la fin
 ├── Magpie/, Magpie-Setup.ps1       (le plein écran, avec Play (fullscreen).cmd)
 ├── Journal - …correctif….cmd       (étape 4, facultative, avec corriger_journal.ps1)
 ├── Quitter - …traduction….cmd      (étape 5, facultative, avec corriger_quitter.ps1)
@@ -58,7 +59,7 @@ Dossier du jeu/
 
 **Mise à jour.** Décompresse la nouvelle version par-dessus l'ancienne. Si `ShigatsuFR.ttf` a changé, ferme le jeu avant de le relancer : Windows ne remplace pas une police déjà chargée.
 
-**Désinstallation.** Si tu as lancé un correctif facultatif, lance d'abord son `.cmd` « annuler » (journal, boîte Quitter). Puis supprime les fichiers copiés : les `.lsb`, `データベース`, `グラフィック`, `ノベルシステム`, `MOVIE`, `サウンド`, `Magpie`, `ShigatsuFR.ttf`, les `.ps1`, les `.cmd` et les `LISEZ-MOI*.txt`.
+**Désinstallation.** Si tu as lancé un correctif facultatif, lance d'abord son `.cmd` « annuler » (journal, boîte Quitter). Puis supprime les fichiers copiés : les `.lsb`, `データベース`, `グラフィック`, `ノベルシステム`, `MOVIE`, `サウンド`, `Magpie`, `ShigatsuFR.ttf`, `ShigatsuFRMono.ttf`, les `.ps1`, les `.cmd` et les `LISEZ-MOI*.txt`.
 
 ## Pourquoi un lanceur
 
@@ -76,7 +77,7 @@ Quelques morceaux ne sont pas traduits, et c'est voulu :
 
 ## Ce qui n'est pas parfait
 
-Cette version n'a pas été jouée en entier (seulement 33% actuellement et toujours en betatesting) : seule une partie a été vue en jeu. Le français peut sonner un peu étranger par endroits, parce que l'ordre des idées et le ton du japonais passent avant un français parfaitement naturel. Si une phrase te paraît fausse, ouvre une Issue avec une capture d'écran.
+Le jeu a été joué jusqu'au bout avec le patch, en betatesting. Les retouches les plus récentes n'ont pas toutes été revues en jeu. Le français peut sonner un peu étranger par endroits, parce que l'ordre des idées et le ton du japonais passent avant un français parfaitement naturel. Si une phrase te paraît fausse, ouvre une Issue avec une capture d'écran.
 
 Les choix de traduction : prénom en premier, suffixes honorifiques gardés (-san, -kun, -chan...), tutoiement entre les filles, et notes de traduction en fin de ligne sous la forme `[NT : ...]`.
 
