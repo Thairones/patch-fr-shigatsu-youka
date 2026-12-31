@@ -77,7 +77,7 @@ Quelques morceaux ne sont pas traduits, et c'est voulu :
 
 ## Ce qui n'est pas parfait
 
-Le jeu a été joué jusqu'au bout avec le patch, en betatesting. Les retouches les plus récentes n'ont pas toutes été revues en jeu. Le français peut sonner un peu étranger par endroits, parce que l'ordre des idées et le ton du japonais passent avant un français parfaitement naturel. Si une phrase te paraît fausse, ouvre une Issue avec une capture d'écran.
+Le jeu a été joué jusqu'au bout avec le patch, en betatesting. D'ailleurs, le français peut sonner un peu étranger par endroits, parce que l'ordre des idées et le ton du japonais passent avant un français parfaitement naturel. Si une phrase te paraît fausse, ouvre une Issue avec une capture d'écran.
 
 Les choix de traduction : prénom en premier, suffixes honorifiques gardés (-san, -kun, -chan...), tutoiement entre les filles, et notes de traduction en fin de ligne sous la forme `[NT : ...]`.
 
